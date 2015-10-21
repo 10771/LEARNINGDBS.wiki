@@ -1,0 +1,3 @@
+**DATABASE**
+
+           "A collection of data that is stored in compact and effiecent manner...
